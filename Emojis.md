@@ -23,7 +23,7 @@ local emojis = emoji_lua("Be1zebub/Emoji.lua", "emoji", "emoji/noto", "master") 
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| alias | string |  |
+| alias | string | ❌ |
 
 Lookups emoji from db, returns as [[Emoji]] instance.
 *This method only operates on data in memory.*
@@ -38,7 +38,7 @@ Lookups emoji from db, returns as [[Emoji]] instance.
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| query | string |  |
+| query | string | ❌ |
 | isPattern | boolean | ✔ |
 | storage | table | ✔ |
 
@@ -55,7 +55,7 @@ Search emojis in db.
 
 | Parameter | Type | Optional |
 |-|-|:-:|
-| text | string |  |
+| text | string | ❌ |
 
 Parse emotes from text
 *This method only operates on data in memory.*
