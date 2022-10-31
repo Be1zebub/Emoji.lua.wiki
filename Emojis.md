@@ -1,3 +1,12 @@
+## Properties
+
+| Name | Type | Description |
+|-|-|-|
+| parent | [[Emojis]] | The parent instance. |
+| uid | string | Unicode-codes or uid. |
+
+----
+
 ### Constructor(repo, dbName, defaultAssets, branch)
 | Parameter | Type | Optional |
 |-|-|:-:|
