@@ -9,7 +9,6 @@
 Gets the emojis from db
 *This method may make an HTTP request.*
 
-#### example:
 ```lua
 local emoji_lua = include("emoji.lua")
 local emojis = emoji_lua("Be1zebub/Emoji.lua", "emoji", "emoji/noto", "master") -- from "gtihub.com/Be1zebub/Emoji.lua", get db "emoji", set default assets pack "emoji/noto", from branch "master"
