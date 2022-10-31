@@ -10,7 +10,7 @@
 
 ----
 
-### Constructor(repo, dbName, defaultAssets, branch)
+### lib.Emojis(repo, dbName, defaultAssets, branch)
 | Parameter | Type | Optional |
 |-|-|:-:|
 | repo | string | ❌ |
@@ -22,8 +22,8 @@ Gets the emojis from db
 *This method may make an HTTP request.*
 
 ```lua
-local emoji_lua = include("emoji.lua")
-local emojis = emoji_lua("Be1zebub/Emoji.lua", "emoji", "emoji/noto", "master") -- from "gtihub.com/Be1zebub/Emoji.lua", get db "emoji", set default assets pack "emoji/noto", from branch "master"
+local lib = include("emoji.lua")
+local emojis = lib.Emojis("Be1zebub/Emoji.lua", "emoji", "emoji/noto", "master") -- from "gtihub.com/Be1zebub/Emoji.lua", get db "emoji", set default assets pack "emoji/noto", from branch "master"
 ```
 
 **Returns:** [[Emojis]]
