@@ -27,8 +27,8 @@ end
 ```
 
 ### To learn more
-[[Emoji]]
-[[Emojis]]
+[[Emoji]]  
+[[Emojis]]  
 [[Collection]]
 
 ### More detail example
