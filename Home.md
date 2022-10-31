@@ -5,7 +5,7 @@ If you are still having questions, visit our [Discord guild](https://discord.inc
 
 ---
 
-## Synopsis:
+## Synopsis
 
 ```lua
 local lib = include("emoji.lua")
