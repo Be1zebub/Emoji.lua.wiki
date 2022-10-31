@@ -18,7 +18,7 @@
 | defaultAssets | string | ✔ |
 | branch | string | ✔ |
 
-Gets the emojis from db
+Constructs new [[Emojis]] object, gets the emojis from db (may fetch db)
 *This method may make an HTTP request.*
 
 ```lua
