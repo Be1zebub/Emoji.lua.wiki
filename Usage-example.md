@@ -1,3 +1,6 @@
+Simple chatbox that shows features of `emoji.lua`.
+you can also call this code via `lib.Debug()`
+
 ```lua
 surface.CreateFont("Emoji.lua", {
 	size = 20,
@@ -37,10 +40,6 @@ coroutine.wrap(function()
 	local scroll = menu:Add("DScrollPanel")
 	scroll:Dock(FILL)
 	scroll.AddText = function(me, text)
-		--Msg(string.rep("\n", 2))
-		--print("\n> ".. text)
-		--PrintTable(emojis:Parse(text))
-
 		local msg = me:Add("EditablePanel")
 		msg:Dock(TOP)
 		msg:DockMargin(0, 8, 0, 0)
