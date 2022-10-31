@@ -1,4 +1,4 @@
-to get instance of this class call [[Emojis]]:Lookup
+to get instance of this class call [[Emojis:Lookup(alias)]] or [[Collection:Lookup(alias)]]
 
 ## Properties
 
