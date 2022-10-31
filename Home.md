@@ -25,3 +25,11 @@ for _, part in ipairs(emojis:Parse(text)) do
 	end
 end
 ```
+
+### To learn more
+[[Emoji]]
+[[Emojis]]
+[[Collection]]
+
+### More detail example
+[[Usage example]]
