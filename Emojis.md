@@ -1,4 +1,3 @@
-----
 ### Constructor(repo, dbName, defaultAssets, branch)
 | Parameter | Type | Optional |
 |-|-|:-:|
