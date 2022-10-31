@@ -2,8 +2,11 @@
 
 | Name | Type | Description |
 |-|-|-|
-| parent | [[Emojis]] | The parent instance. |
-| uid | string | Unicode-codes or uid. |
+| dbName | string | Name of .json db |
+| db | table | DB that contains all emojis. |
+| aliases | table | Assoc, pairs: "alias" => "uid" |
+| assets | table | List of all assets available for this db |
+| raw | string | Url to directory with assets |
 
 ----
 
