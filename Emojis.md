@@ -1,8 +1,8 @@
 ### Constructor(repo, dbName, defaultAssets, branch)
 | Parameter | Type | Optional |
 |-|-|:-:|
-| repo | string |  |
-| dbName | string |  |
+| repo | string | ❌ |
+| dbName | string | ❌ |
 | defaultAssets | string | ✔ |
 | branch | string | ✔ |
 
