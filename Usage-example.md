@@ -17,7 +17,7 @@ surface.CreateFont("Emoji.lua/Entry", {
 })
 
 coroutine.wrap(function()
-	local emojis = Emoji:Collection()
+	local collection = Emoji:Collection()
 	:Add(Emoji("Be1zebub/Emoji.lua", "emoji", "emoji/noto"))
 	:Add(Emoji("Be1zebub/Emoji.lua", "elite-pepe"))
 	:Add(Emoji("Be1zebub/Emoji.lua", "elite-gorgeous"))
@@ -45,7 +45,7 @@ coroutine.wrap(function()
 		msg:DockMargin(0, 8, 0, 0)
 
 		coroutine.wrap(function()
-			for _, part in ipairs(emojis:Parse(text)) do
+			for _, part in ipairs(collection:Parse(text)) do
 				if part.IsEmoji then
 					if inc_ui then
 						local img = msg:Add("inc_ui/material")
