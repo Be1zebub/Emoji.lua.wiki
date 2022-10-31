@@ -1,3 +1,5 @@
+you can add [[Emojis]] instance in [[Collection]] via [Collection:Add(emojis)](https://github.com/Be1zebub/Emoji.lua/wiki/Collection#collectionaddemojis)
+
 ## Properties
 
 | Name | Type | Description |
