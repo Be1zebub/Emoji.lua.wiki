@@ -62,6 +62,6 @@ Parse emotes from text
 
 `":wave: world! I love :new_moon:️" > {Emoji("emoji", "1f44b"), "world! I love", Emoji("emoji", "1f311")}`
 
-**Returns:** table
+**Returns:** table - that contents text-parts & [[Emoji]]'s
 
 ----
