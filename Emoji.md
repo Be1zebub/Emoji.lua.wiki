@@ -1,4 +1,4 @@
-to get instance of this class call [[Emojis:Lookup(alias)]] or [[Collection:Lookup(alias)]]
+to get instance of this class call [Emojis:Lookup(alias)](https://github.com/Be1zebub/Emoji.lua/wiki/Emojis#emojislookupalias) or [Collection:Lookup(alias)](https://github.com/Be1zebub/Emoji.lua/wiki/Collection#collectionlookupalias)
 
 ## Properties
 
