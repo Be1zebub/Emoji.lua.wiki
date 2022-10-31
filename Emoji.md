@@ -14,7 +14,7 @@ to get instance of this class call [Emojis:Lookup(alias)](https://github.com/Be1
 |-|-|:-:|
 | assetPack | string | ✔ |
 
-Lookups path
+Lookups path  
 *This method only operates on data in memory.*
 
 **Returns:** string
@@ -26,7 +26,7 @@ Lookups path
 |-|-|:-:|
 | assetPack | string | ✔ |
 
-Lookups url
+Lookups url  
 *This method only operates on data in memory.*
 
 **Returns:** string
@@ -38,7 +38,7 @@ Lookups url
 |-|-|:-:|
 | assetPack | string | ✔ |
 
-Downloads raw image
+Downloads raw image  
 *This method always make an HTTP request.*
 
 **Returns:** string
@@ -51,7 +51,7 @@ Downloads raw image
 | assetPack | string | ✔ |
 | flags | string | ✔ |
 
-Get IMaterial from cache or download it.
+Get IMaterial from cache or download it.  
 *This method may make an HTTP request.*
 
 **Returns:** [IMaterial](https://wiki.facepunch.com/gmod/IMaterial)
