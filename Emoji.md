@@ -1,3 +1,5 @@
+to get instance of this class call [[Emojis]]:Lookup
+
 ## Properties
 
 | Name | Type | Description |
