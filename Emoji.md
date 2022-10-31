@@ -1,4 +1,13 @@
-### Emote:Path(assetPack)
+## Properties
+
+| Name | Type | Description |
+|-|-|-|
+| parent | [[Emojis]] | The parent instance. |
+| uid | string | Unicode-codes or uid. |
+
+----
+
+### Emoji:Path(assetPack)
 | Parameter | Type | Optional |
 |-|-|:-:|
 | assetPack | string | ✔ |
@@ -10,7 +19,7 @@ Lookups path
 
 ----
 
-### Emote:URL(assetPack)
+### Emoji:URL(assetPack)
 | Parameter | Type | Optional |
 |-|-|:-:|
 | assetPack | string | ✔ |
@@ -22,7 +31,7 @@ Lookups url
 
 ----
 
-### Emote:Download(assetPack)
+### Emoji:Download(assetPack)
 | Parameter | Type | Optional |
 |-|-|:-:|
 | assetPack | string | ✔ |
@@ -34,7 +43,7 @@ Downloads raw image
 
 ----
 
-### Emote:Material(assetPack, flags)
+### Emoji:Material(assetPack, flags)
 | Parameter | Type | Optional |
 |-|-|:-:|
 | assetPack | string | ✔ |
