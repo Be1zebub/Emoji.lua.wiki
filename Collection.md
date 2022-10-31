@@ -11,7 +11,7 @@
 |-|-|:-:|
 | emojis | varargs [[Emojis]] | ✔ |
 
-Constructs new [[Collection]]
+Constructs new [[Collection]]  
 *This method only operates on data in memory.*
 
 ----
@@ -21,29 +21,10 @@ Constructs new [[Collection]]
 |-|-|:-:|
 | emojis | [[Emojis]] | ❌ |
 
-Adds [[Emojis]] object to collection
+Adds [[Emojis]] object to collection  
 *This method only operates on data in memory.*
 
 ----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Collection:Lookup(alias)
 
@@ -51,7 +32,7 @@ Adds [[Emojis]] object to collection
 |-|-|:-:|
 | alias | string | ❌ |
 
-Lookups emoji from db, returns as [[Emoji]] instance. (looks for [[Emoji]] in all added [[Emojis]])
+Lookups emoji from db, returns as [[Emoji]] instance. (looks for [[Emoji]] in all added [[Emojis]])  
 *This method only operates on data in memory.*
 
 `":hmm:" > Emote("elite-pepe", "hmm")`
@@ -68,7 +49,7 @@ Lookups emoji from db, returns as [[Emoji]] instance. (looks for [[Emoji]] in al
 | isPattern | boolean | ✔ |
 | storage | table | ✔ |
 
-Search emojis in db. (looks for [[Emoji]] in all added [[Emojis]])
+Search emojis in db. (looks for [[Emoji]] in all added [[Emojis]])  
 *This method only operates on data in memory.*
 
 `"coo" > {Emote("elite-gorgeous", "cool"), Emote("elite-memes", "cool_story_bob")}`
@@ -83,7 +64,7 @@ Search emojis in db. (looks for [[Emoji]] in all added [[Emojis]])
 |-|-|:-:|
 | text | string | ❌ |
 
-Parse emotes from text (looks for [[Emoji]] in all added [[Emojis]])
+Parse emotes from text (looks for [[Emoji]] in all added [[Emojis]])  
 *This method only operates on data in memory.*
 
 `":wave: world! Im :very_dovolen:" > {Emoji("emoji", "1f44b"), "world! Im ", Emoji("elite-roflan", "very_dovolen")}`
